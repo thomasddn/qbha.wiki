@@ -1,5 +1,3 @@
-# Full docker-compose example
-
 This `docker-compose.yml` example loads all services you need to get started with Qbus and Home Assistant:
 * Home Assistant
 * Mosquitto
